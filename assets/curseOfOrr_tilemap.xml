@@ -1,0 +1,7 @@
+<TextureAtlas imagePath="tilemap_packed.png">
+
+	<SubTexture name="player.png" x="128" y="128" width="16" height="16"/>
+	<SubTexture name="bone.png" x="48" y="112" width="16" height="16"/>
+
+
+</TextureAtlas>
